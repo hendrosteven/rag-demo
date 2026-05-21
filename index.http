@@ -1,0 +1,57 @@
+GET http://localhost:3000/
+
+###
+
+POST http://localhost:3000/api/ingest
+Content-Type: application/json
+
+{
+    "filePath": "documents/company_policy_handbook.txt"
+}
+
+###
+
+POST http://localhost:3000/api/agent/rag
+Content-Type: application/json
+
+{
+    "question": "What is the company's policy on remote work?"
+}
+
+###
+
+POST http://localhost:3000/api/agent/ask
+Content-Type: application/json
+
+{
+    "question": "What is the company's policy on remote work?"
+}
+
+
+###
+
+POST http://localhost:3000/api/agent/ask
+Content-Type: application/json
+
+{
+    "question": "What time is it now?"
+}
+
+###
+
+POST http://localhost:3000/api/agent/ask
+Content-Type: application/json
+
+{
+    "question": "calculate 200 * 10?"
+}
+
+
+###
+
+POST http://localhost:3000/api/agent/ask
+Content-Type: application/json
+
+{
+    "question": "Explain about LangChaing in simple words?"
+}

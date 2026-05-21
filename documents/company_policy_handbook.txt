@@ -1,0 +1,85 @@
+[COMPANY NAME] EMPLOYEE POLICY HANDBOOK
+
+Version: 1.0
+Effective Date: [Insert Date]
+Applicable To: All Employees
+
+Welcome to [Company Name]. This handbook outlines our core operational policies. These guidelines are designed to foster a safe, productive, and fair working environment for everyone. Please read through these policies carefully and retain this document for future reference.
+
+
+1. REMOTE WORK POLICY
+
+Purpose & Scope
+This policy outlines the guidelines for employees working from locations other than the primary company office. Remote work is a cooperative arrangement based on the needs of the job, duties, and performance.
+
+Guidelines
+* Eligibility: Remote work is available to full-time employees whose job duties can be effectively performed outside the office, subject to manager and HR approval.
+* Core Hours: Remote employees are expected to be available and online during our core business hours: [e.g., 10:00 AM – 4:00 PM EST].
+* Equipment & Security: The company will provide necessary hardware (e.g., laptop, corporate accounts). Employees must maintain a secure, private internet connection and adhere to all company cybersecurity protocols.
+* Workspace: Employees must ensure their remote workspace is safe, professional, and free from excessive distractions during working hours.
+
+
+2. LEAVE POLICY
+
+Purpose & Scope
+We believe in a healthy work-life balance and provide various leave options to ensure employees can rest, recover, and tend to personal matters.
+
+Categories of Leave
+* Paid Time Off (PTO): All full-time employees receive [e.g., 20 days] of PTO per calendar year, accrued monthly. PTO covers vacation, personal days, and minor illnesses.
+* Sick Leave: Employees receive [e.g., 5 days] of dedicated paid sick leave per year for medical appointments or illness recovery. 
+* Approval Process: Except for emergencies, PTO requests must be submitted via [HR Portal/Software] at least [e.g., two weeks] in advance and approved by your direct manager.
+* Carry-Over: A maximum of [e.g., 5 days] of unused PTO can be carried over to the next calendar year. Any additional unused PTO will expire.
+
+
+3. MATERNITY & PARENTAL LEAVE POLICY
+
+Purpose & Scope
+[Company Name] supports new parents during the joyous and transitionary period of welcoming a new child through birth, adoption, or foster placement.
+
+Policy Details
+* Maternity Leave: Birthing mothers are entitled to [e.g., 14 weeks] of fully paid maternity leave for physical recovery and newborn bonding.
+* Paternal/Partner Leave: Non-birthing parents (including adoptive/foster parents) are entitled to [e.g., 6 weeks] of fully paid parental leave.
+* Notice Period: Employees should notify HR and their manager at least [e.g., 3 months] before the expected leave start date to ensure smooth transition planning.
+* Job Protection: Employees returning from parental leave will return to their previous position or an equivalent role with the same pay and benefits.
+
+
+4. EXPENSE REIMBURSEMENT POLICY
+
+Purpose & Scope
+This policy defines the rules for incurring and reimbursing valid business-related expenses.
+
+Eligible Expenses
+The company will reimburse reasonable expenses directly related to business operations, including:
+* Client entertainment and meals (up to [$X] per person).
+* Business travel (economy airfare, standard hotel rooms, and public transport).
+* Approved home office equipment or software subscriptions.
+
+Submission Process
+1. Keep itemized receipts for all transactions (credit card slips alone are not sufficient).
+2. Submit expenses via [Expense Tool/Expensify] with a brief business justification within [30 days] of incurring the expense.
+3. Approved expenses will be reimbursed in the next standard payroll cycle.
+
+
+5. TRAINING & PROFESSIONAL DEVELOPMENT POLICY
+
+Purpose & Scope
+We are committed to the continuous growth of our team members. This policy outlines our support for external learning, certifications, and skills development.
+
+Guidelines
+* Annual Allowance: Every full-time employee is eligible for an annual training stipend of up to [$1,500] for courses, conferences, books, or certifications relevant to their current or future role at the company.
+* Approval: Before purchasing any training material or registering for a course, employees must submit a request to their manager detailing how it benefits their role.
+* Time Off for Training: Up to [e.g., 3 days] of paid professional development leave may be granted per year to attend approved conferences or exams.
+
+
+6. YEARLY BONUS POLICY
+
+Purpose & Scope
+This policy outlines the framework for discretionary annual performance bonuses, designed to reward outstanding contributions to the company’s success.
+
+How it Works
+* Eligibility: Full-time employees who have been with the company for at least [e.g., 6 months] prior to the end of the fiscal year are eligible for a prorated bonus.
+* Criteria: Bonus payouts are discretionary and calculated based on two main components:
+  1. Company Performance: Meeting or exceeding annual corporate revenue targets.
+  2. Individual Performance: Achieving individual Key Performance Indicators (KPIs) set during annual reviews.
+* Timeline: Bonuses are typically evaluated at the end of the fiscal year and, if applicable, paid out in [e.g., March] of the following year. 
+
